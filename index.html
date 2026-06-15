@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>องค์ประกอบของคอมพิวเตอร์</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&family=Prompt:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>
+            <div class="logo-icon"><i class="fas fa-cubes"></i></div>
+            <span>องค์ประกอบ<br>คอมพิวเตอร์</span>
+        </h2>
+        <ul>
+            <li><a href="#home" class="active"><i class="fas fa-house"></i> <span>หน้าแรก</span></a></li>
+            <li><a href="#cpu"><i class="fas fa-microchip"></i> <span>CPU</span></a></li>
+            <li><a href="#ram"><i class="fas fa-memory"></i> <span>RAM</span></a></li>
+            <li><a href="#storage"><i class="fas fa-hard-drive"></i> <span>Storage</span></a></li>
+            <li><a href="#input-output"><i class="fas fa-desktop"></i> <span>อุปกรณ์ I/O</span></a></li>
+            <li><a href="#euler"><i class="fas fa-infinity"></i> <span>คณิตศาสตร์ & คอมฯ</span></a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn"><i class="fas fa-moon"></i> สลับโหมดโคมไฟ</button>
+    </div>
+
+    <div class="content">
+        <section id="home" class="content-section animate-fade-in">
+            <div class="hero-banner">
+                <span class="hero-tag">💻 Computer Science 101</span>
+                <h1 class="typing-text">วิชาองค์ประกอบของคอมพิวเตอร์</h1>
+                <p class="lead">เจาะลึกโครงสร้างพื้นฐานและกลไกการทำงานประมวลผลเบื้องหลังเทคโนโลยีแห่งอนาคต</p>
+                <a href="#cpu" class="btn-primary animate-pulse">เริ่มต้นเข้าสู่บทเรียน <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </section>
+
+        <section id="cpu" class="content-section">
+            <h2><i class="fas fa-microchip"></i> หน่วยประมวลผลกลาง (CPU)</h2>
+            <p><strong>CPU (Central Processing Unit)</strong> เปรียบเสมือน "สมอง" ของคอมพิวเตอร์ มีหน้าที่ในการคิดคำนวณ ประมวลผล และควบคุมการทำงานของอุปกรณ์อื่นๆ ในระบบ</p>
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=800&q=80" alt="CPU Microchip">
+                <p class="image-caption">ภาพถ่ายชิปหน่วยประมวลผลกลาง (CPU)</p>
+            </div>
+            <div class="info-card">
+                <h4><i class="fas fa-gears"></i> โครงสร้างภายในของ CPU ประกอบด้วย:</h4>
+                <ul>
+                    <li><strong>ALU (Arithmetic and Logic Unit):</strong> หน่วยคำนวณและตรรกะ ทำหน้าที่บวก ลบ คูณ หาร และเปรียบเทียบข้อมูล</li>
+                    <li><strong>CU (Control Unit):</strong> หน่วยควบคุม ทำหน้าที่ประสานงานและควบคุมการทำงานของทุกส่วนในคอมพิวเตอร์</li>
+                    <li><strong>Cache Memory:</strong> หน่วยความจำความเร็วสูงมากที่อยู่ภายใน CPU เพื่อช่วยให้เข้าถึงข้อมูลที่ใช้บ่อยได้เร็วขึ้น</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="ram" class="content-section">
+            <h2><i class="fas fa-memory"></i> หน่วยความจำหลัก (RAM)</h2>
+            <p><strong>RAM (Random Access Memory)</strong> เป็นหน่วยความจำหลักที่ทำงานแบบ <strong>Volatile</strong> ข้อมูลจะหายไปทั้งหมดเมื่อไม่มีกระแสไฟฟ้าเลี้ยง</p>
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=800&q=80" alt="Computer RAM">
+                <p class="image-caption">แผงวงจรหน่วยความจำแรม (RAM)</p>
+            </div>
+        </section>
+
+        <section id="storage" class="content-section">
+            <h2><i class="fas fa-hard-drive"></i> หน่วยเก็บข้อมูลสำรอง (Storage)</h2>
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ประเภท Storage</th>
+                            <th>กลไกการทำงาน</th>
+                            <th>ความเร็วการอ่าน-เขียน</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge badge-hdd">HDD</span> <strong>Hard Disk Drive</strong></td>
+                            <td>ใช้จานแม่เหล็กหมุนและหัวอ่านเชิงกล</td>
+                            <td>ความเร็วมาตรฐานทั่วไป (ตามรอบหมุน)</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-ssd">SSD</span> <strong>Solid State Drive</strong></td>
+                            <td>ใช้ชิปวงจรอิเล็กทรอนิกส์กึ่งตัวนำ</td>
+                            <td><i class="fas fa-bolt" style="color: #eab308;"></i> เร็วแรงสูงสุดในยุคนี้</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="input-output" class="content-section">
+            <h2><i class="fas fa-right-left"></i> อุปกรณ์รับข้อมูลและแสดงผล</h2>
+            <div class="grid-container">
+                <div class="grid-box">
+                    <div class="icon-header"><i class="fas fa-keyboard"></i></div>
+                    <h4>อุปกรณ์รับข้อมูล (Input Devices)</h4>
+                    <p>ทำหน้าที่รับข้อมูลเข้าสู่ระบบ</p>
+                    <ul>
+                        <li>คีย์บอร์ด (Keyboard)</li>
+                        <li>เมาส์ (Mouse)</li>
+                    </ul>
+                </div>
+                <div class="grid-box">
+                    <div class="icon-header" style="background: linear-gradient(135deg, #ec4899, #d946ef); color: white;"><i class="fas fa-desktop"></i></div>
+                    <h4>อุปกรณ์แสดงผล (Output Devices)</h4>
+                    <p>ทำหน้าที่แสดงผลลัพธ์สู่ผู้ใช้งาน</p>
+                    <ul>
+                        <li>จอภาพ (Monitor)</li>
+                        <li>เครื่องพิมพ์ (Printer)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="euler" class="content-section">
+            <h2><i class="fas fa-infinity"></i> เลออนฮาร์ด ออยเลอร์ กับวิทยาการคอมพิวเตอร์</h2>
+            <p><strong>เลออนฮาร์ด ออยเลอร์ (Leonhard Euler)</strong> นักคณิตศาสตร์อัจฉริยะ รากฐานสูตรและแนวคิดคณิตศาสตร์ของเขาถูกนำมาเขียนคอมพิวเตอร์และอัลกอริทึมในปัจจุบันอย่างมหาศาล</p>
+            
+            <div class="grid-container">
+                <div class="grid-box">
+                    <div class="icon-header" style="background: linear-gradient(135deg, #10b981, #059669); color: white;"><i class="fas fa-network-wired"></i></div>
+                    <h4>ทฤษฎีกราฟ (Graph Theory)</h4>
+                    <p>ต้นกำเนิดจากการแก้ปัญหา "สะพานเมืองเคอนิชส์แบร์ค" ปัจจุบันกลายเป็นส่วนสำคัญในการคำนวณโครงข่ายเซิร์ฟเวอร์อินเทอร์เน็ต และระบบนำทาง GPS</p>
+                </div>
+                <div class="grid-box">
+                    <div class="icon-header" style="background: linear-gradient(135deg, #6366f1, #4f46e5); color: white;"><i class="fas fa-vr-cardboard"></i></div>
+                    <h4>มุมออยเลอร์ (Euler Angles)</h4>
+                    <p>การหมุนวัตถุในระบบ 3 มิติ (Yaw, Pitch, Roll) ที่เป็นส่วนสำคัญอย่างมากในเอนจินเขียนเกมคอมพิวเตอร์ 3D และระบบคอมพิวเตอร์กราฟิกภาพยนตร์</p>
+                </div>
+            </div>
+
+            <div class="info-card euler-card">
+                <h4>เอกลักษณ์ของออยเลอร์ (Euler's Identity)</h4>
+                <div class="equation-box">e<sup>iπ</sup> + 1 = 0</div>
+                <p class="sub-text">สมการที่นักวิทยาศาสตร์ทั่วโลกโหวตว่า "สวยงามที่สุดในคณิตศาสตร์" เพราะนำตัวแปรที่ไม่น่าเจอกันมารวมกันได้อย่างลงตัว</p>
+            </div>
+        </section>
+    </div>
+
+    <button id="backToTop" class="back-to-top-btn"><i class="fas fa-arrow-up-long"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
